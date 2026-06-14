@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Program1/Program1.vcxproj" Id="6d5f7643-f85e-4de0-87bb-6f9cdbfa5142" />
+  <Project Path="Program2/Program2.vcxproj" Id="3dbda988-c12d-42af-8e6b-a40199253915" />
+  <Project Path="Task1_PageReplacement/Task1_PageReplacement.vcxproj" Id="17c8a4b7-5224-46d3-92d9-bad167537e65" />
+</Solution>
